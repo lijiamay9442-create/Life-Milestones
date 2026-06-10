@@ -1,4 +1,4 @@
-# Timeline App
+# Life-Milestones
 
 A lightweight schedule app built around a date-based timeline. It can be installed on a phone's home screen and used offline.
 
